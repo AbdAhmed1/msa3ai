@@ -33,3 +33,9 @@ ul.f li{background:var(--glass);border:1px solid var(--line);border-radius:16px;
 .info small{display:block;color:var(--mut)}
 .btn.dark{color:#1a1200}.note{color:var(--mut);font-size:14px;margin-top:14px}
 footer{border-top:1px solid var(--line);color:var(--mut);text-align:center;padding:26px 0;margin-top:40px;font-size:14px}
+.feat{margin:28px 0 8px}
+.feat summary{list-style:none;cursor:pointer;display:inline-block;padding:12px 22px;border-radius:14px;border:1px solid var(--line);background:var(--glass);color:inherit;font-weight:700}
+.feat summary::-webkit-details-marker{display:none}
+.feat summary::after{content:" +"}
+.feat[open] summary::after{content:" \2212"}
+.feat ul{margin-top:14px}
