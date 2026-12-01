@@ -23,7 +23,7 @@ nav a{color:var(--mut);text-decoration:none;margin-inline-start:18px;font-size:1
 .app-head .icon{width:112px;height:112px;font-size:48px;border-radius:30px;margin:0}
 .app-head h1{font-size:36px}.app-head p{color:var(--mut);font-size:17px}
 h3{font-size:20px;margin:34px 0 14px}
-.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 2px 14px;scrollbar-width:thin}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 2px 14px;scrollbar-width:thin;scrollbar-color:#4a5470 transparent}
 .shot{flex:0 0 min(230px,62vw);scroll-snap-align:center;border-radius:24px;border:1px solid var(--line);background:var(--glass);padding:6px;display:block}
 .shot img{display:block;width:100%;height:auto;border-radius:18px}
 ul.f{list-style:none;padding:0;display:grid;gap:10px}
